@@ -6,7 +6,7 @@ import {
   SetMetadata,
 } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
-import { PrismaService } from '@/prisma/prisma.service';
+import { PrismaService } from '../../prisma/prisma.service';
 
 export const REQUIRED_CAPABILITIES_KEY = 'requiredCapabilities';
 export const RequireCapabilities = (...capabilities: string[]) =>

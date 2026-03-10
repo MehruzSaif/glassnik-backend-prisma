@@ -8,11 +8,11 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { LiveService } from './live.service';
-import { JwtAuthGuard } from '@/auth/guards/jwt-auth.guard';
+import { JwtAuthGuard } from '../../auth/guards/jwt-auth.guard';
 import {
   CapabilitiesGuard,
   RequireCapabilities,
-} from '@/auth/guards/capabilities.guard';
+} from '../../auth/guards/capabilities.guard';
 
 @Controller('live')
 export class LiveController {

@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '@/prisma/prisma.service';
-import { CursorPaginationDto, PaginatedResponse } from '@/common/dto/cursor-pagination.dto';
+import { PrismaService } from '../../prisma/prisma.service';
+import { CursorPaginationDto, PaginatedResponse } from '../../common/dto/cursor-pagination.dto';
 
 @Injectable()
 export class MobileService {

@@ -7,12 +7,12 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { MobileService } from './mobile.service';
-import { JwtAuthGuard } from '@/auth/guards/jwt-auth.guard';
+import { JwtAuthGuard } from '../../auth/guards/jwt-auth.guard';
 import {
   CapabilitiesGuard,
   RequireCapabilities,
-} from '@/auth/guards/capabilities.guard';
-import { CursorPaginationDto } from '@/common/dto/cursor-pagination.dto';
+} from '../../auth/guards/capabilities.guard';
+import { CursorPaginationDto } from '../../common/dto/cursor-pagination.dto';
 
 @Controller('mobile')
 export class MobileController {
