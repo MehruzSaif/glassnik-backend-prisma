@@ -14,6 +14,12 @@ async function bootstrap() {
   // Enable validation for all incoming requests
   app.useGlobalPipes(new ValidationPipe({ whitelist: true, transform: true }));
 
+  // Enable CORS so the React Native frontend can connect in development
+  app.enableCors({
+    origin: process.env.FRONTEND_URL ? process.env.FRONTEND_URL.split(',') : true,
+    credentials: true,
+  });
+
   // Ensures Prisma shuts down gracefully
   app.enableShutdownHooks();
 
